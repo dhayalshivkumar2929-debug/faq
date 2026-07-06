@@ -1,0 +1,64 @@
+@import url(./root.css);
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: var(--ff);
+    text-decoration: none;
+    list-style-type: none;
+    color: inherit;
+}
+
+.header {
+    background: #F6E300;
+    min-height: 577px;
+    padding-bottom: 100px;
+}
+
+.container {
+    max-width: 922px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.items {
+    padding: 23px 25px 19px 31px;
+    background-color: #FFF03F !important;
+    margin-bottom: 10px;
+}
+
+.flush {
+    max-width: 922px;
+    margin: 0 auto;
+}
+
+.heading1 {
+    padding-top: 58px;
+    font-style: Bold;
+    font-size: var(--fs-custom-48);
+    line-height: 100%;
+    margin-bottom: 26px;
+    text-align: center;
+}
+
+
+
+.btn1 {
+    font-weight: 600;
+    font-size: var(--fs-custom-18);
+    color: #000000;
+    line-height: 100%;
+    background-color: #FFF03F !important;
+    max-width: 866px;
+}
+
+.para1 {
+    font-size: var(--fs-custom-18);
+    line-height: 180%;
+    background-color: #FFF03F !important;
+    color: #000000;
+    max-width: 866px;
+    opacity: 70%;
+
+
+}
